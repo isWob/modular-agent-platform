@@ -36,3 +36,11 @@ Browser ──HTTP/SSE──> API ──PostgreSQL
 ## Run 状态转换
 
 Run 状态使用集中状态机校验。`completed`、`failed` 和 `cancelled` 为终态，不能再次进入执行状态。审批拒绝会以拒绝结果恢复原工具调用，因此 Run 从 `waiting_approval` 回到 `running`，由 Agent Loop 决定后续结束方式。
+
+## Agent Runtime v1
+
+单进程 `runAgent()` 接收模型 Provider、工具定义、任务上下文和运行预算。`ToolRegistry` 在执行前用 Ajv 校验工具参数。每条工具结果携带原始 `tool_call_id` 返回模型。Runtime 当前直接返回完成、失败、取消、调用上限、token/费用上限和 deadline 状态；持久化、审批和 Worker 投递由后续增量实现。
+
+## Agent Runtime v1
+
+单进程 `runAgent()` 接收模型 Provider、工具定义、任务上下文和运行预算。`ToolRegistry` 在执行前用 Ajv 校验工具参数。每条工具结果携带原始 `tool_call_id` 返回模型。Runtime 当前直接返回完成、失败、取消、调用上限、token/费用上限和 deadline 状态；持久化、审批和 Worker 投递由后续增量实现。
