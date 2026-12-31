@@ -1,0 +1,8 @@
+{
+  "name": "@modular-agent/plugin-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts"
+  }
+}
