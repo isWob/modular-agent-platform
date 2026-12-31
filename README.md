@@ -1,6 +1,6 @@
-# Modular Agent Runtime
+# Modular Agent Platform
 
-一个从零实现的分布式插件式 Agent Runtime。项目重点是插件契约、可恢复任务执行、人工审批和可追溯运行记录。
+一个从零实现的分布式插件式 Agent 平台。项目包含 Agent Runtime、插件 Worker、可恢复任务执行、人工审批和可追溯运行记录。
 
 ## 开发环境
 

@@ -1,5 +1,5 @@
 {
-  "name": "modular-agent-runtime",
+  "name": "modular-agent-platform",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -8,8 +8,8 @@
     "node": ">=24.22.3 <25"
   },
   "scripts": {
-    "dev:api": "pnpm --filter @modular-agent/api dev",
-    "dev:web": "pnpm --filter @modular-agent/web dev",
+    "dev:api": "pnpm --filter @modular-agent-platform/api dev",
+    "dev:web": "pnpm --filter @modular-agent-platform/web dev",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest"

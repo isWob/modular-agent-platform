@@ -1,1 +1,1 @@
-export const examplePluginPackageName = "@modular-agent/example-utility";
+export const examplePluginPackageName = "@modular-agent-platform/example-utility";

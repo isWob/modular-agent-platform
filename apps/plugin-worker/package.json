@@ -1,5 +1,5 @@
 {
-  "name": "@modular-agent/plugin-worker",
+  "name": "@modular-agent-platform/plugin-worker",
   "private": true,
   "type": "module",
   "scripts": {

@@ -1,5 +1,5 @@
 {
-  "name": "@modular-agent/runtime",
+  "name": "@modular-agent-platform/runtime",
   "version": "0.1.0",
   "private": true,
   "type": "module",

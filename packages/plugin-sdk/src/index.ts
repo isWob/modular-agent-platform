@@ -1,1 +1,1 @@
-export const pluginSdkPackageName = "@modular-agent/plugin-sdk";
+export const pluginSdkPackageName = "@modular-agent-platform/plugin-sdk";

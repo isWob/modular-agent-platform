@@ -1,5 +1,5 @@
 {
-  "name": "@modular-agent/storage",
+  "name": "@modular-agent-platform/storage",
   "version": "0.1.0",
   "private": true,
   "type": "module",

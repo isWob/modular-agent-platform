@@ -1,5 +1,5 @@
 {
-  "name": "@modular-agent/plugin-sdk",
+  "name": "@modular-agent-platform/plugin-sdk",
   "version": "0.1.0",
   "private": true,
   "type": "module",

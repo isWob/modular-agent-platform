@@ -1,1 +1,1 @@
-export const storagePackageName = "@modular-agent/storage";
+export const storagePackageName = "@modular-agent-platform/storage";

@@ -1,5 +1,5 @@
 {
-  "name": "@modular-agent/example-utility",
+  "name": "@modular-agent-platform/example-utility",
   "version": "0.1.0",
   "private": true,
   "type": "module",

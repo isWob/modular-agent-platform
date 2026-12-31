@@ -1,5 +1,5 @@
 {
-  "name": "@modular-agent/web",
+  "name": "@modular-agent-platform/web",
   "private": true,
   "type": "module",
   "scripts": {
