@@ -31,4 +31,8 @@ Browser ──HTTP/SSE──> API ──PostgreSQL
 
 ## 开发阶段
 
-见项目计划中的增量 0 至增量 14。当前仓库先实现增量 0 的工程骨架。
+见项目计划中的增量 0 至增量 14。增量 0 建立 workspace 和可运行的 API/Web 骨架。增量 1 定义跨进程共享的数据契约和 Run 状态机。
+
+## Run 状态转换
+
+Run 状态使用集中状态机校验。`completed`、`failed` 和 `cancelled` 为终态，不能再次进入执行状态。审批拒绝会以拒绝结果恢复原工具调用，因此 Run 从 `waiting_approval` 回到 `running`，由 Agent Loop 决定后续结束方式。
